@@ -1,0 +1,14 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vs/
+.vscode/
+
+## F#
+*.fsproj.user
+
+## Claude
+CLAUDE.md

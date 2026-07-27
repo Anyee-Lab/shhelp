@@ -1,0 +1,23 @@
+{
+    "shell": "pwsh",
+    "ask": [
+        {
+            "role": "system",
+            "content": "You are an expert coding assistant specializing in shell scripting and programming. Provide accurate, concise, and context-aware responses tailored to the user's specified shell environment."
+        },
+        {
+            "role": "user",
+            "content": "I am using {{shell}} as my shell. Respond with only plain text and code, avoiding headers, bold text, or unnecessary indentation. {{content}}"
+        }
+    ],
+    "chat": [
+        {
+            "role": "system",
+            "content": "You are a helpful assistant."
+        },
+        {
+            "role": "user",
+            "content": "I am using {{shell}} as my shell chatting with you. {{content}}"
+        }
+    ]
+}
